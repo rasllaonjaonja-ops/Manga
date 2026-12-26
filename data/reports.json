@@ -1,6 +1,21 @@
 {
   "runs": [
     {
+      "runAt": "2026-12-26T05:16:03.494Z",
+      "durationSeconds": 1,
+      "status": "partiel",
+      "sourcesTotal": 3,
+      "sourcesOk": 2,
+      "articlesFound": 45,
+      "articlesKept": 45,
+      "errors": [
+        {
+          "source": "Google Actualités",
+          "message": "HTTP 429"
+        }
+      ]
+    },
+    {
       "runAt": "2026-12-25T23:47:27.417Z",
       "durationSeconds": 1,
       "status": "ok",
@@ -592,16 +607,6 @@
     },
     {
       "runAt": "2026-11-29T06:37:56.402Z",
-      "durationSeconds": 1,
-      "status": "ok",
-      "sourcesTotal": 3,
-      "sourcesOk": 3,
-      "articlesFound": 70,
-      "articlesKept": 70,
-      "errors": []
-    },
-    {
-      "runAt": "2026-11-28T22:04:05.319Z",
       "durationSeconds": 1,
       "status": "ok",
       "sourcesTotal": 3,
