@@ -1,6 +1,16 @@
 {
   "runs": [
     {
+      "runAt": "2027-01-01T13:28:09.388Z",
+      "durationSeconds": 1,
+      "status": "ok",
+      "sourcesTotal": 3,
+      "sourcesOk": 3,
+      "articlesFound": 70,
+      "articlesKept": 70,
+      "errors": []
+    },
+    {
       "runAt": "2027-01-01T01:17:53.087Z",
       "durationSeconds": 1,
       "status": "ok",
@@ -592,16 +602,6 @@
     },
     {
       "runAt": "2026-12-08T06:41:52.796Z",
-      "durationSeconds": 1,
-      "status": "ok",
-      "sourcesTotal": 3,
-      "sourcesOk": 3,
-      "articlesFound": 70,
-      "articlesKept": 70,
-      "errors": []
-    },
-    {
-      "runAt": "2026-12-07T16:46:02.996Z",
       "durationSeconds": 1,
       "status": "ok",
       "sourcesTotal": 3,
